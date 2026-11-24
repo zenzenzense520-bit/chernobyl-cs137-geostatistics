@@ -62,8 +62,9 @@ def run(config: ProjectConfig = CONFIG) -> None:
     configure_style()
     config.ensure_directories()
     figures = config.figure_dir
-    for old in figures.glob("*.png"):
-        old.unlink()
+    for ext in ("*.png", "*.pdf", "*.svg"):
+        for old in figures.glob(ext):
+            old.unlink()
     LOGGER.info("读取并审计 UKCEH 原始数据")
     samples, audit = load_samples(config)
     xy = samples.coordinates
