@@ -1,0 +1,23 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Logs & temporary files
+logs/
+*.log
+
+# Generated binary Office deliverables & large intermediate arrays (code-only repo)
+docs/*.pptx
+docs/*.docx
+data/processed/*.npz
+data/raw/*.zip
+data/raw/ukceh_chernobyl_1987/supporting-documents/*.rtf
+outputs/figures/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+~$*

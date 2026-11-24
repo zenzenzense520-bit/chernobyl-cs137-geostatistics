@@ -1,0 +1,202 @@
+{
+"@context": "https://w3id.org/ro/crate/1.2/context",
+"@graph": [
+{
+"@type": "CreativeWork",
+"@id": "ro-crate-metadata.json",
+"conformsTo": { "@id": "https://w3id.org/ro/crate/1.2" },
+"about": { "@id": "https://catalogue.ceh.ac.uk/id/a408ac9d-763e-4f4c-ba72-73bc2d1f596d" }
+},
+{
+"@type":"Dataset",
+"name":"Spatial radionuclide deposition data from the 60 km radial area around the Chernobyl nuclear power plant, 1987",
+"@id": "https://catalogue.ceh.ac.uk/id/a408ac9d-763e-4f4c-ba72-73bc2d1f596d",
+"identifier": {"@id": "https://doi.org/10.5285/a408ac9d-763e-4f4c-ba72-73bc2d1f596d"},
+"citation":"Kashparov, V., Levchuk, S., Zhurba, M., Protsak, V., Beresford, N.A., Chaplow, J.S. (2019). Spatial radionuclide deposition data from the 60 km radial area around the Chernobyl nuclear power plant, 1987. NERC Environmental Information Data Centre. (Dataset). https://doi.org/10.5285/a408ac9d-763e-4f4c-ba72-73bc2d1f596d",
+"hasPart": [
+{"@id":
+"data/Radionuclide_deposition_60km_ChNPP.csv"
+} ,
+{"@id":
+"supporting-documents/Spatial_radionuclide_deposition_metadata.rtf"
+} ],
+"description":"Data comprise sample site information, dose rate, radionuclide (zirconium-95, niobium-95, ruthenium-106, caesium-134, caesium-137 and cerium-144) deposition, and exchangeable caesium-134 and 137 in soils collected from within a 60 km radius of the Chernobyl nuclear power plant (ChNPP) in 1987 following the Chernobyl nuclear accident on 26th April 1986. The work was carried out by the Ukrainian Institute of Agricultural Radiology (UIAR), a division of National University of Life and Environmental Sciences of Ukraine. Funding for preparing this data set was provided by the TREE project (funded by NERC, the Environment Agency and Radioactive Waste Management Ltd under the RATE programme) and associated iCLEAR projects (funded by NERC).",
+"isAccessibleForFree": true,
+"datePublished":"2019-09-17",
+"keywords": [
+"Chernobyl"
+,
+"Chornobyl"
+,
+"Ukraine"
+,
+{"@type": "DefinedTerm","@id": "http://onto.nerc.ac.uk/CEHMD/topic/17","name": "Soil" }
+,
+{"@type": "DefinedTerm","@id": "http://onto.nerc.ac.uk/CEHMD/topic/8","name": "Radioecology" }
+],
+"creator": [
+{"@id": "#creator0"},
+{"@id": "#creator1"},
+{"@id": "#creator2"},
+{"@id": "#creator3"},
+{"@id": "https://orcid.org/0000-0002-8722-0238"},
+{"@id": "https://orcid.org/0000-0002-8058-8697"}
+],
+"@reverse": {
+"citation":[
+{"@id": "https://doi.org/10.5194/essd-12-1861-2020"}
+]
+},
+"temporalCoverage":[
+"1987-05-05/1987-06-08" ],
+"spatialCoverage": [ {"@id": "#bbox0"}],
+"license": {"@id": "https://spdx.org/licenses/OGL-UK-3.0"},
+"distribution": [ {"@id": "#distribution0"}],
+"publisher":{"@id":"https://ror.org/04xw4m193"},
+"provider" : {"@id":"https://ror.org/04xw4m193"},
+"includedInDataCatalog":{ "@id": "#eidc-dataCatalogue"}
+},
+{
+"@id": "#eidc-dataCatalogue",
+"@type":"DataCatalog",
+"name":"Environmental Information Data Centre",
+"alternateName":"EIDC",
+"url":"https://catalogue.ceh.ac.uk/eidc/documents"
+},
+{
+"@id": "https://ror.org/04xw4m193",
+"@type":"Organization",
+"name":"NERC EDS Environmental Information Data Centre",
+"email": "info@eidc.ac.uk"
+}
+,{
+"@id": "https://spdx.org/licenses/OGL-UK-3.0",
+"@type": "CreativeWork",
+"name": "Open Government Licence v3",
+"alternateName":"OGL-UK-3.0",
+"sameAs": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}
+,{
+"@id": "https://doi.org/10.5285/a408ac9d-763e-4f4c-ba72-73bc2d1f596d",
+"@type":"PropertyValue",
+"propertyID": "https://registry.identifiers.org/registry/doi",
+"value": "10.5285/a408ac9d-763e-4f4c-ba72-73bc2d1f596d",
+"url": "https://doi.org/10.5285/a408ac9d-763e-4f4c-ba72-73bc2d1f596d"
+}
+, {
+"@id": "#bbox0",
+"@type":"Place",
+"geo": {
+"@id": "#geoshape0"
+}
+},
+{
+"@id": "#geoshape0",
+"@type": "GeoShape",
+"box":"30.16 51.27, 29.681 51.558"
+}
+,
+{
+"@id": "#creator0",
+"@type": "Person",
+"name": "Kashparov, V."
+, "familyName": "Kashparov"
+, "givenName": "V."
+,"affiliation":{
+"@type":"Organization",
+"name":"Ukrainian Institute of Agricultural Radiology (UIAR)"
+}
+},
+{
+"@id": "#creator1",
+"@type": "Person",
+"name": "Levchuk, S."
+, "familyName": "Levchuk"
+, "givenName": "S."
+,"affiliation":{
+"@type":"Organization",
+"name":"Ukrainian Institute of Agricultural Radiology (UIAR)"
+}
+},
+{
+"@id": "#creator2",
+"@type": "Person",
+"name": "Zhurba, M."
+, "familyName": "Zhurba"
+, "givenName": "M."
+,"affiliation":{
+"@type":"Organization",
+"name":"Ukrainian Institute of Agricultural Radiology (UIAR)"
+}
+},
+{
+"@id": "#creator3",
+"@type": "Person",
+"name": "Protsak, V."
+, "familyName": "Protsak"
+, "givenName": "V."
+,"affiliation":{
+"@type":"Organization",
+"name":"Ukrainian Institute of Agricultural Radiology (UIAR)"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-8722-0238",
+"@type": "Person",
+"name": "Beresford, N.A."
+, "familyName": "Beresford"
+, "givenName": "N.A."
+,"affiliation":{
+"@id": "https://ror.org/00pggkr55"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-8058-8697",
+"@type": "Person",
+"name": "Chaplow, J.S."
+, "familyName": "Chaplow"
+, "givenName": "J.S."
+,"affiliation":{
+"@id": "https://ror.org/00pggkr55"
+}
+}
+, {
+"@id": "https://doi.org/10.5194/essd-12-1861-2020",
+"@type": "CreativeWork"
+,"citation": "Kashparov, V., Levchuk, S., Zhurba, M., Protsak, V., Beresford, N.A., & Chaplow, J.S. (2020). Spatial radionuclide deposition data from the 60 km radial area around the Chernobyl Nuclear Power Plant: results from a sampling survey in 1987. Earth System Science Data, 12(3), 1861–1875."
+,"url": "https://doi.org/10.5194/essd-12-1861-2020"
+}
+, {
+"@id":
+"data/Radionuclide_deposition_60km_ChNPP.csv"
+,"name": "Radionuclide_deposition_60km_ChNPP.csv","@type": "File"
+,"encodingFormat": "text/csv"
+,"sha256": "2e6ccd1df54a33ac5ea7e3474393802569a2f9ba2a07d01e37a241b967e1d873"
+,"lastModified": "2019-09-17T14:45:42"
+,"bytes": 68965
+,"contentUrl": "data/Radionuclide_deposition_60km_ChNPP.csv"
+}
+, {
+"@id":
+"supporting-documents/Spatial_radionuclide_deposition_metadata.rtf"
+,"name": "Spatial_radionuclide_deposition_metadata.rtf","@type": "File"
+,"encodingFormat": "text/rtf"
+,"sha256": "1ea2cd35f80b2f063b6a3cecd4b0af46435e4842116e7520bac520d647593caf"
+,"lastModified": "2019-09-17T14:45:28"
+,"bytes": 1475141
+,"contentUrl": "supporting-documents/Spatial_radionuclide_deposition_metadata.rtf"
+}
+, {
+"@id": "#distribution0",
+"@type":"DataDownload",
+"contentUrl":"https://data-package.ceh.ac.uk/data/a408ac9d-763e-4f4c-ba72-73bc2d1f596d"
+,"encodingFormat":"application/zip"
+}
+, {
+"@id": "https://ror.org/00pggkr55",
+"@type": "Organization",
+"name": "UK Centre for Ecology & Hydrology",
+"identifier": "https://ror.org/00pggkr55"
+}
+]
+}

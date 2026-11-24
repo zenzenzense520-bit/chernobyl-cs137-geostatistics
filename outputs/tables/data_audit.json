@@ -1,0 +1,20 @@
+{
+  "total_rows": 540,
+  "total_columns": 21,
+  "valid_cs137": 488,
+  "missing_cs137": 52,
+  "nonnumeric_cs137": 0,
+  "duplicate_polar_coordinates": 0,
+  "minimum_ci_km2": 0.1,
+  "q25_ci_km2": 2.2,
+  "median_ci_km2": 8.405405405405405,
+  "mean_ci_km2": 24.113513513513514,
+  "q75_ci_km2": 23.25,
+  "maximum_ci_km2": 448.64864864864865,
+  "skewness": 4.030684776372516,
+  "log_skewness": 0.36194697615962274,
+  "above_1_ci_km2": 428,
+  "above_15_ci_km2": 176,
+  "coordinate_system": "ChNPP-4 局部平面坐标；x=r·sinθ，y=r·cosθ；单位 km",
+  "conversion": "1 Ci/km² = 37,000 Bq/m²"
+}
