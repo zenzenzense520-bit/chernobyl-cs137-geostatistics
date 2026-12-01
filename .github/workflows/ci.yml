@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+permissions:
+  contents: read
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+        with:
+          python-version: '3.11'
+          enable-cache: true
+      - name: Install dependencies
+        run: uv sync --locked
+      - name: Syntax check
+        run: uv run python -m compileall -q src scripts
+      - name: Run geostatistics pipeline headlessly
+        env:
+          MPLBACKEND: Agg
+          PYTHONUTF8: '1'
+        run: |
+          PYTHONPATH="$PWD/src" uv run --no-sync python -m chernobyl.pipeline
+          uv run --no-sync python -c "import json; from pathlib import Path; s=json.loads(Path('outputs/analysis_summary.json').read_text(encoding='utf-8')); assert s['data']['valid_cs137'] > 0; assert 'cross_validation_5fold' in s; print('Verified Chernobyl geostatistics pipeline summary.')"
